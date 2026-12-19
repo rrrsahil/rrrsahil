@@ -143,10 +143,8 @@ I love building projects and experimenting with new technologies.
 # 🏆 GitHub Trophies
 
 <p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=rrrsahil&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4"
-    alt="GitHub Profile Trophies"
-  />
+  <img src="https://gitshine.com/trophy?username=rrrsahil&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4"
+       alt="GitHub Trophies" />
 </p>
 
 ---
