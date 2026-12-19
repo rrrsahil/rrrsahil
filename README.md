@@ -143,9 +143,10 @@ I love building projects and experimenting with new technologies.
 # 🏆 GitHub Trophies
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rrrsahil&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4"/>
-
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=rrrsahil&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4"
+    alt="GitHub Profile Trophies"
+  />
 </p>
 
 ---
@@ -153,9 +154,10 @@ I love building projects and experimenting with new technologies.
 # 📈 GitHub Activity Graph
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rrrsahil&theme=tokyo-night&hide_border=true"/>
-
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rrrsahil&theme=tokyo-night&hide_border=true"
+    alt="GitHub Activity Graph"
+  />
 </p>
 
 ---
