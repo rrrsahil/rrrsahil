@@ -160,9 +160,7 @@ I love building projects and experimenting with new technologies.
 # 🐍 GitHub Contribution Snake
 
 <p align="center">
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
-
+  <img width="100%" src="https://raw.githubusercontent.com/rrrsahil/rrrsahil/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
 </p>
 
 ---
