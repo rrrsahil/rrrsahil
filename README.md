@@ -7,10 +7,6 @@
 <h3 align="center">🚀 MERN Stack Developer • Data Scientist • Full Stack Engineer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=MERN+Stack+Developer;Data+Scientist;Machine+Learning+%26+Deep+Learning;Building+RAG+Pipelines;NLP+%26+LLM+Enthusiast;Building+Scalable+Web+Apps&center=true&width=650&height=45&color=6C63FF&vCenter=true&size=22" alt="Typing animation" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?lines=MERN+Stack+Developer;Data+Scientist;Machine+Learning+%26+Deep+Learning;Building+RAG+Pipelines;NLP+%26+LLM+Enthusiast;Building+Scalable+Web+Apps&center=true&width=650&height=32&color=6C63FF&vCenter=true&size=22" alt="Typing animation" /><br/><br/>
   <b>🟢 Open to Work — Full Stack &amp; Data Science</b><br/><br/>
   <a href="https://github.com/rrrsahil?tab=repositories"><img align="absmiddle" src="https://readme-typing-svg.herokuapp.com/?font=Inter&weight=600&size=15&duration=1&pause=1000000&color=1F2328&center=true&vCenter=true&width=200&height=22&lines=%E2%9A%A1+Public+Repositories%3A+50" alt="Public Repositories: 50" /></a>&nbsp;•&nbsp;<b>🧠 Deep Learning &amp; NLP</b>
