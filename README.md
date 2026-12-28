@@ -12,7 +12,11 @@
 
 <p align="center">
   <b>🟢 Open to Work — Full Stack &amp; Data Science</b><br/><br/>
-  ⚡ <a href="https://github.com/rrrsahil?tab=repositories">Public Repositories <!--REPO_COUNT_START-->50<!--REPO_COUNT_END--></a> &nbsp;•&nbsp; 🧠 Deep Learning &amp; NLP
+  <a href="https://github.com/rrrsahil?tab=repositories">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=⚡+Public+Repositories:+50&center=true&width=250&height=25&color=E6EDF3&vCenter=true&size=16&duration=100000&pause=100000" alt="Public Repositories 50" />
+  </a>
+  <br/>
+  🧠 Deep Learning &amp; NLP
 </p>
 ---
 
