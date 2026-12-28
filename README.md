@@ -125,8 +125,8 @@ I love building projects and experimenting with new technologies.
 # 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rrrsahil&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=rrrsahil&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rrrsahil&theme=tokyonight" alt="GitHub stats" />
+  <img height="180" src="https://streak-stats.demolab.com?user=rrrsahil&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
