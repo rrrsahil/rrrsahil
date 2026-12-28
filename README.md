@@ -11,11 +11,10 @@
 </p>
 
 <p align="center">
-  <b>🟢 Open to Work — Full Stack &amp; Data Science</b><br/>
+  <b>🟢 Open to Work — Full Stack & Data Science</b><br/>
   <a href="https://github.com/rrrsahil?tab=repositories">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&weight=600&size=15&duration=1&pause=1000000&color=1F2328&center=true&vCenter=true&width=225&height=22&lines=%E2%9A%A1+Public+Repositories%3A+50" alt="Public Repositories: 50" />
-  </a>
-  &nbsp;•&nbsp; <b>🧠 Deep Learning &amp; NLP</b>
+    <img align="absmiddle" src="https://readme-typing-svg.herokuapp.com/?font=Inter&weight=600&size=15&duration=1&pause=1000000&color=1F2328&center=true&vCenter=true&width=205&height=22&lines=%E2%9A%A1+Public+Repositories%3A+50" alt="Public Repositories: 50" />
+  </a> • <b>🧠 Deep Learning &amp; NLP</b>
 </p>
 
 ---
