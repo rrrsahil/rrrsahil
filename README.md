@@ -13,7 +13,7 @@
 <p align="center">
   <b>🟢 Open to Work — Full Stack &amp; Data Science</b><br/><br/>
   <a href="https://github.com/rrrsahil?tab=repositories">
-    <img src="https://img.shields.io/badge/⚡_Public_Repositories-50-24292F?style=flat-square" alt="Public Repositories 50" />
+    <img src="https://img.shields.io/badge/⚡_Public_Repositories-50-EAECEF?style=flat-square&labelColor=F6F8FA" alt="Public Repositories 50" />
   </a>
   &nbsp;•&nbsp; 🧠 Deep Learning &amp; NLP
 </p>
