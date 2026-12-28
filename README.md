@@ -4,14 +4,20 @@
 
 <h1 align="center">Hi 👋 I'm Alok Pandit</h1>
 
-<h3 align="center">
-🚀 MERN Stack Developer • Blockchain Developer • Full Stack Engineer
-</h3>
+<h3 align="center">🚀 MERN Stack Developer • Data Scientist • Full Stack Engineer</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?lines=Full%20Stack%20Developer;MERN%20Stack%20Developer;Blockchain%20Developer;Building%20Scalable%20Web%20Apps;Web3%20Developer;Smart%20Contract%20Engineer&center=true&width=650&height=45&color=6C63FF&vCenter=true&size=22"/>
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=MERN+Stack+Developer;Data+Scientist;Machine+Learning+%26+Deep+Learning;Building+RAG+Pipelines;NLP+%26+LLM+Enthusiast;Building+Scalable+Web+Apps&center=true&width=650&height=45&color=6C63FF&vCenter=true&size=22" alt="Typing animation" />
 </p>
 
+<p align="center">
+  <b>🟢 Open to Work — Full Stack &amp; Data Science</b><br/><br/>
+  <a href="https://github.com/rrrsahil?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Frrrsahil&query=%24.public_repos&label=%E2%9A%A1%20Public%20Repositories&color=6C63FF&style=flat-square" alt="Public repositories" />
+  </a>
+  <br/>
+  🧠 Deep Learning &amp; NLP
+</p>
 ---
 
 # 💫 About Me
