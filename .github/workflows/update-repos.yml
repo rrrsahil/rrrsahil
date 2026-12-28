@@ -1,0 +1,40 @@
+name: Update Public Repo Count
+
+on:
+  schedule:
+    - cron: '*/30 * * * *' # Har 30 minute mein real count check karega
+  workflow_dispatch:       # Manual run button ke liye
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch Real Public Repo Count & Update README
+        run: |
+          PUBLIC=$(curl -s "https://api.github.com/users/rrrsahil" | jq '.public_repos')
+
+          python3 -c "
+          import re
+          with open('README.md', 'r', encoding='utf-8') as f:
+              content = f.read()
+
+          new_line = f'<!--REPO_COUNT_START-->\n  ⚡ <a href=\"https://github.com/rrrsahil?tab=repositories\">Public Repositories {int(\"$PUBLIC\")}</a>\n  <!--REPO_COUNT_END-->'
+          updated = re.sub(r'<!--REPO_COUNT_START-->.*?<!--REPO_COUNT_END-->', new_line, content, flags=re.DOTALL)
+
+          with open('README.md', 'w', encoding='utf-8') as f:
+              f.write(updated)
+          "
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update public repo count" && git push)
