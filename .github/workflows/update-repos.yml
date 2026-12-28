@@ -2,8 +2,8 @@ name: Update Public Repo Count
 
 on:
   schedule:
-    - cron: '*/30 * * * *' # Har 30 minute mein real count check karega
-  workflow_dispatch:       # Manual run button ke liye
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
   push:
     branches: [ main ]
 
@@ -25,8 +25,7 @@ jobs:
           with open('README.md', 'r', encoding='utf-8') as f:
               content = f.read()
 
-          new_line = f'<!--REPO_COUNT_START-->\n  ⚡ <a href=\"https://github.com/rrrsahil?tab=repositories\">Public Repositories {int(\"$PUBLIC\")}</a> &nbsp;•&nbsp; 🧠 Deep Learning &amp; NLP\n  <!--REPO_COUNT_END-->'
-          updated = re.sub(r'<!--REPO_COUNT_START-->.*?<!--REPO_COUNT_END-->', new_line, content, flags=re.DOTALL)
+          updated = re.sub(r'<!--REPO_COUNT_START-->.*?<!--REPO_COUNT_END-->', f'<!--REPO_COUNT_START-->{int(\"$PUBLIC\")}<!--REPO_COUNT_END-->', content, flags=re.DOTALL)
 
           with open('README.md', 'w', encoding='utf-8') as f:
               f.write(updated)
