@@ -12,9 +12,9 @@
 
 <p align="center">
   <b>🟢 Open to Work — Full Stack &amp; Data Science</b><br/><br/>
-  <a href="https://github.com/rrrsahil?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Frrrsahil&query=%24.public_repos&label=%E2%9A%A1%20Public%20Repositories&color=6C63FF&style=flat-square" alt="Public repositories" />
-  </a>
+  <!--REPO_COUNT_START-->
+  ⚡ <a href="https://github.com/rrrsahil?tab=repositories">Public Repositories 50</a>
+  <!--REPO_COUNT_END-->
   <br/>
   🧠 Deep Learning &amp; NLP
 </p>
