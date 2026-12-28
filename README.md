@@ -11,12 +11,13 @@
 </p>
 
 <p align="center">
-  <b>🟢 Open to Work — Full Stack &amp; Data Science</b><br/><br/>
+  <b>🟢 Open to Work — Full Stack &amp; Data Science</b><br/>
   <a href="https://github.com/rrrsahil?tab=repositories">
-    <img src="https://img.shields.io/badge/⚡_Public_Repositories-50-EAECEF?style=flat-square&labelColor=F6F8FA" alt="Public Repositories 50" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&weight=600&size=15&duration=1&pause=1000000&color=1F2328&center=true&vCenter=true&width=225&height=22&lines=%E2%9A%A1+Public+Repositories%3A+50" alt="Public Repositories: 50" />
   </a>
-  &nbsp;•&nbsp; 🧠 Deep Learning &amp; NLP
+  &nbsp;•&nbsp; <b>🧠 Deep Learning &amp; NLP</b>
 </p>
+
 ---
 
 # 💫 About Me
