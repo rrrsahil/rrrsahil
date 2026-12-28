@@ -25,7 +25,7 @@ jobs:
           with open('README.md', 'r', encoding='utf-8') as f:
               content = f.read()
 
-          new_line = f'<!--REPO_COUNT_START-->\n  ⚡ <a href=\"https://github.com/rrrsahil?tab=repositories\">Public Repositories {int(\"$PUBLIC\")}</a>\n  <!--REPO_COUNT_END-->'
+          new_line = f'<!--REPO_COUNT_START-->\n  ⚡ <a href=\"https://github.com/rrrsahil?tab=repositories\">Public Repositories {int(\"$PUBLIC\")}</a> &nbsp;•&nbsp; 🧠 Deep Learning &amp; NLP\n  <!--REPO_COUNT_END-->'
           updated = re.sub(r'<!--REPO_COUNT_START-->.*?<!--REPO_COUNT_END-->', new_line, content, flags=re.DOTALL)
 
           with open('README.md', 'w', encoding='utf-8') as f:
