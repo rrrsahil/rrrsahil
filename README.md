@@ -13,10 +13,8 @@
 <p align="center">
   <b>🟢 Open to Work — Full Stack &amp; Data Science</b><br/><br/>
   <!--REPO_COUNT_START-->
-  ⚡ <a href="https://github.com/rrrsahil?tab=repositories">Public Repositories 50</a>
+  ⚡ <a href="https://github.com/rrrsahil?tab=repositories">Public Repositories 50</a> &nbsp;•&nbsp; 🧠 Deep Learning &amp; NLP
   <!--REPO_COUNT_END-->
-  <br/>
-  🧠 Deep Learning &amp; NLP
 </p>
 ---
 
