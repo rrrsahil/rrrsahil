@@ -16,7 +16,7 @@
 
 # 💫 About Me
 
-Hi 👋 I'm **Alok Pandit**
+Hi 🫵 I'm **Alok Pandit**
 
 I am a **Full Stack Developer and Data Scientist** pursuing an **M.Tech in Information Technology**, passionate about building intelligent, scalable web applications and applied AI/ML solutions.
 
@@ -77,9 +77,9 @@ I love turning complex data and ideas into clean, interactive web products.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,nextjs,vite" height="48" alt="Frontend Skills" />
-  <img src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=reactrouter&logoColor=CA4245" height="48" alt="React Router" />
-  <img src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=axios&logoColor=5A29E4" height="48" alt="Axios" />
-  <img src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=materialdesignicons&logoColor=3B82F6" height="48" alt="Responsive Design" />
+  <img src="https://api.iconify.design/simple-icons/reactrouter.svg?color=%23CA4245" width="48" height="48" alt="React Router" />
+  <img src="https://api.iconify.design/simple-icons/axios.svg?color=%235A29E4" width="48" height="48" padding="2" alt="Axios" />
+  <img src="https://api.iconify.design/mdi/responsive.svg?color=%236366F1" width="48" height="48" alt="Responsive Design" />
 </p>
 
 ---
