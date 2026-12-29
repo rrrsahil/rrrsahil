@@ -70,18 +70,16 @@ I love turning complex data and ideas into clean, interactive web products.
 
 ---
 
+
 # 🧑‍💻 Tech Stack
 
 ## 🎨 Frontend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,redux,tailwind,bootstrap" alt="Frontend Technologies" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vite" alt="Vite" />
-  <img src="https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
-  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,nextjs,vite" height="48" alt="Frontend Skills" />
+  <img src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=reactrouter&logoColor=CA4245" height="48" alt="React Router" />
+  <img src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=axios&logoColor=5A29E4" height="48" alt="Axios" />
+  <img src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=materialdesignicons&logoColor=3B82F6" height="48" alt="Responsive Design" />
 </p>
 
 ---
@@ -89,13 +87,13 @@ I love turning complex data and ideas into clean, interactive web products.
 ## ⚙️ Backend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,fastapi" alt="Backend Technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,fastapi" height="48" alt="nodejs,express,python,flask,fastapi" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT Authentication" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+  <img src="https://api.iconify.design/mdi/api.svg?color=%233B82F6" width="38" height="38" alt="api" />
+  <img src="https://api.iconify.design/simple-icons/jsonwebtokens.svg?color=%23D63AFF" width="38" height="38" alt="jsonwebtokens" />
+  <img src="https://api.iconify.design/simple-icons/mongoose.svg?color=%23C0392B" width="38" height="38" alt="mongoose" />
 </p>
 
 ---
@@ -103,13 +101,13 @@ I love turning complex data and ideas into clean, interactive web products.
 ## 🗄️ Database & Storage
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" height="48" alt="mongodb,mysql,sqlite" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
-  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
-  <img src="https://img.shields.io/badge/Local%20Storage-4285F4?style=for-the-badge" alt="Local Storage" />
+  <img src="https://api.iconify.design/simple-icons/mongodb.svg?color=%2347A248" width="38" height="38" alt="mongodb" />
+  <img src="https://api.iconify.design/mdi/database-outline.svg?color=%233B82F6" width="38" height="38" alt="database-outline" />
+  <img src="https://api.iconify.design/simple-icons/cloudinary.svg?color=%233448C5" width="38" height="38" alt="cloudinary" />
 </p>
 
 ---
@@ -117,20 +115,22 @@ I love turning complex data and ideas into clean, interactive web products.
 ## 📊 Data Science & Analytics
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+  <img src="https://api.iconify.design/devicon/numpy.svg" width="48" height="48" alt="numpy" />
+  <img src="https://api.iconify.design/devicon/pandas.svg" width="48" height="48" alt="pandas" />
+  <img src="https://api.iconify.design/devicon/matplotlib.svg" width="48" height="48" alt="matplotlib" />
+  <img src="https://api.iconify.design/devicon/jupyter.svg" width="48" height="48" alt="jupyter" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
+  <img src="https://api.iconify.design/mdi/chart-bell-curve.svg?color=%234C72B0" width="38" height="38" alt="chart-bell-curve" />
+  <img src="https://api.iconify.design/simple-icons/googlecolab.svg?color=%23F9AB00" width="38" height="38" alt="googlecolab" />
+  <img src="https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346" width="38" height="38" alt="microsoftexcel" />
+  <img src="https://api.iconify.design/mdi/database-search.svg?color=%233B82F6" width="38" height="38" alt="database-search" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=jupyter" alt="Jupyter Notebook" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+  <img src="https://api.iconify.design/mdi/broom.svg?color=%23F59E0B" width="38" height="38" alt="broom" />
+  <img src="https://api.iconify.design/mdi/chart-scatter-plot.svg?color=%238B5CF6" width="38" height="38" alt="chart-scatter-plot" />
 </p>
 
 ---
@@ -140,25 +140,31 @@ I love turning complex data and ideas into clean, interactive web products.
 **Libraries & Frameworks**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv" alt="ML Libraries" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv" height="48" alt="ML libraries" />
+  <img src="https://api.iconify.design/simple-icons/keras.svg?color=%23D00000" width="48" height="48" alt="keras" />
 </p>
 
 **Machine Learning Algorithms**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Random%20Forest-228B22?style=for-the-badge" alt="Random Forest" />
-  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" alt="XGBoost" />
+  <img src="https://api.iconify.design/mdi/forest.svg?color=%23228B22" width="38" height="38" alt="forest" />
+  <img src="https://api.iconify.design/mdi/lightning-bolt.svg?color=%23F59E0B" width="38" height="38" alt="lightning-bolt" />
 </p>
 
 **Deep Learning Architectures & Concepts**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ANN-6C63FF?style=for-the-badge" alt="ANN" />
-  <img src="https://img.shields.io/badge/CNN-6C63FF?style=for-the-badge" alt="CNN" />
-  <img src="https://img.shields.io/badge/NLP-008080?style=for-the-badge" alt="NLP" />
-  <img src="https://img.shields.io/badge/Feature%20Engineering-FF9800?style=for-the-badge" alt="Feature Engineering" />
-  <img src="https://img.shields.io/badge/Model%20Evaluation-795548?style=for-the-badge" alt="Model Evaluation" />
+  <img src="https://api.iconify.design/mdi/brain.svg?color=%23EC4899" width="38" height="38" alt="brain" />
+  <img src="https://api.iconify.design/mdi/brain.svg?color=%238B5CF6" width="38" height="38" alt="brain" />
+</p>
+
+<p align="center">
+  <img src="https://api.iconify.design/mdi/text-recognition.svg?color=%233B82F6" width="38" height="38" alt="text-recognition" />
+  <img src="https://api.iconify.design/mdi/chart-line.svg?color=%2310B981" width="38" height="38" alt="chart-line" />
+</p>
+
+<p align="center">
+  <img src="https://api.iconify.design/mdi/feature-search-outline.svg?color=%23F97316" width="38" height="38" alt="feature-search-outline" />
 </p>
 
 ---
@@ -166,15 +172,18 @@ I love turning complex data and ideas into clean, interactive web products.
 ## 🧠 AI & Generative AI
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=openai" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="42" height="42" alt="openai" />
+  <img src="https://api.iconify.design/simple-icons/langchain.svg?color=%232E8B7A" width="42" height="42" alt="langchain" />
+  <img src="https://api.iconify.design/simple-icons/huggingface.svg?color=%23FF9D00" width="42" height="42" alt="huggingface" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" alt="LLMs" />
-  <img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs API" />
+  <img src="https://api.iconify.design/mdi/brain.svg?color=%23EC4899" width="38" height="38" alt="brain" />
+  <img src="https://api.iconify.design/mdi/database-search.svg?color=%233B82F6" width="38" height="38" alt="database-search" />
+</p>
+
+<p align="center">
+  <img src="https://api.iconify.design/simple-icons/elevenlabs.svg?color=%23808080" width="38" height="38" alt="elevenlabs" />
 </p>
 
 ---
@@ -182,8 +191,8 @@ I love turning complex data and ideas into clean, interactive web products.
 ## 🌍 Geospatial & GIS
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white" alt="Google Earth Engine" />
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS" />
+  <img src="https://api.iconify.design/simple-icons/qgis.svg?color=%23589632" width="48" height="48" alt="qgis" />
+  <img src="https://api.iconify.design/simple-icons/googleearthengine.svg?color=%234285F4" width="48" height="48" alt="googleearthengine" />
 </p>
 
 ---
@@ -191,8 +200,7 @@ I love turning complex data and ideas into clean, interactive web products.
 ## 🛠️ Developer Tools & Version Control
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" alt="Developer Tools" />
-  <img src="https://img.shields.io/badge/Git%20Bash-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git Bash" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,bash" height="48" alt="git,github,vscode,postman,npm,bash" />
 </p>
 
 ---
@@ -200,9 +208,9 @@ I love turning complex data and ideas into clean, interactive web products.
 ## 🚀 Deployment & Applications
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vercel,netlify" alt="Deployment Platforms" />
-  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://skillicons.dev/icons?i=vercel,netlify" height="48" alt="vercel,netlify" />
+  <img src="https://api.iconify.design/simple-icons/render.svg?color=%238A2BE2" width="48" height="48" alt="render" />
+  <img src="https://api.iconify.design/simple-icons/streamlit.svg?color=%23FF4B4B" width="48" height="48" alt="streamlit" />
 </p>
 
 ---
