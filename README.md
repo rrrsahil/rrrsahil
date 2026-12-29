@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=220&section=header&text=Alok%20Pandit&fontSize=50&fontColor=ffffff&animation=fadeIn"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=220&section=header&text=Alok%20Pandit&fontSize=50&fontColor=ffffff&animation=fadeIn" alt="Alok Pandit Header" />
 </p>
 
 <h1 align="center">Hi 👋 I'm Alok Pandit</h1>
