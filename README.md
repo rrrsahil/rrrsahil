@@ -77,9 +77,11 @@ I love turning complex data and ideas into clean, interactive web products.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,nextjs,vite" height="48" alt="Frontend Skills" />
-  <img src="https://api.iconify.design/simple-icons/reactrouter.svg?color=%23CA4245" width="48" height="48" alt="React Router" />
-  <img src="https://api.iconify.design/simple-icons/axios.svg?color=%235A29E4" width="48" height="48" padding="2" alt="Axios" />
-  <img src="https://api.iconify.design/mdi/responsive.svg?color=%236366F1" width="48" height="48" alt="Responsive Design" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/Responsive_Design-3B82F6?style=flat&logo=responsively&logoColor=white" alt="Responsive Design" />
 </p>
 
 ---
