@@ -239,5 +239,5 @@ Built with ❤️ by <b>Alok Pandit</b>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&width=1500&section=footer" alt="Alok Pandit Footer" />
 </p>
