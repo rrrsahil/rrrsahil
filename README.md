@@ -18,41 +18,39 @@
 
 Hi 👋 I'm **Alok Pandit**
 
-I am a **Full Stack Developer and Blockchain Developer** who enjoys building modern web applications and decentralized systems.
+I am a **Full Stack Developer and Data Scientist** pursuing an **M.Tech in Information Technology**, passionate about building intelligent, scalable web applications and applied AI/ML solutions.
 
-I focus on creating **scalable applications**, writing **clean maintainable code**, and building **real-world digital products**.
+I focus on creating **end-to-end digital products**, developing **Machine Learning, Deep Learning, and RAG pipelines**, and writing **clean, maintainable code**.
 
-I enjoy solving complex technical problems and constantly learning new technologies in **Web Development and Web3 ecosystems**.
+I enjoy solving complex technical problems across **Full Stack Web Development (MERN/Python)**, **Natural Language Processing (NLP)**, and **Geospatial & Data Analytics**.
 
 ---
 
 # 🚀 What I'm Doing
 
 🔭 Currently Working On  
-Building **scalable MERN stack applications and Web3 platforms**
+Building **scalable MERN & Python web applications and RAG/ML pipelines**
 
 🤝 Looking To Collaborate On  
-Open-source **Full Stack and Blockchain projects**
+Open-source **Full Stack, Data Science, and GenAI/LLM projects**
 
 📚 Currently Learning  
 
-• System Design  
-• Blockchain infrastructure  
-• Smart contract security  
-• Scalable backend architectures  
+• System Design & Scalable Backend Architectures  
+• Large Language Models (LLMs) & RAG Systems  
+• Deep Learning & NLP Optimization  
+• Cloud Deployment & MLOps  
 
 💬 Ask Me About  
 
-• React  
-• Node.js  
-• MongoDB  
-• Express  
-• REST APIs  
-• Web3 Development  
+• MERN Stack (MongoDB, Express, React, Node.js)  
+• Python, FastAPI & Streamlit  
+• Machine Learning, Deep Learning & NLP  
+• REST APIs & System Architecture  
 
 ⚡ Fun Fact  
 
-I love building projects and experimenting with new technologies.
+I love turning complex data and ideas into clean, interactive web products.
 
 ---
 
