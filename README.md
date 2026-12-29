@@ -16,7 +16,7 @@
 
 # 💫 About Me
 
-Hi 🫵 I'm **Alok Pandit**
+Hi 👋 I'm **Alok Pandit**
 
 I am a **Full Stack Developer and Data Scientist** pursuing an **M.Tech in Information Technology**, passionate about building intelligent, scalable web applications and applied AI/ML solutions.
 
