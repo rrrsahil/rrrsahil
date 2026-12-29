@@ -75,9 +75,7 @@ I love turning complex data and ideas into clean, interactive web products.
 ## Frontend Development
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap"/>
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,bootstrap" alt="Frontend skills" />
 </p>
 
 ---
@@ -85,29 +83,32 @@ I love turning complex data and ideas into clean, interactive web products.
 ## Backend Development
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb"/>
-
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,flask" alt="Backend skills" />
 </p>
 
 ---
 
-## Blockchain & Web3
+## Data Science & Machine Learning
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=solidity,ethereum"/>
-
+  <img src="https://skillicons.dev/icons?i=py,sklearn,tensorflow" alt="Data science skills" /><br/><br/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=sql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Whisper-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper" />
 </p>
 
 ---
 
-## Tools
+## Tools & Deployment
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vite"/>
-
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vite,docker,vercel" alt="Tools" /><br/><br/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
 </p>
 
 ---
